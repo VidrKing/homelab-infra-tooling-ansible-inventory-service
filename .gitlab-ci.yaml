@@ -1,0 +1,17 @@
+---
+#Нерабочий код чисто для объявления логики
+stages:
+  - initialization
+  - inventory-creation
+
+yc-init:
+  stage: initialization
+  tags: docker-runner
+  script:
+  rules:
+
+source-metadata:
+  stage: inventory-creation
+  tags: docker-runner
+  script:
+  rules:
